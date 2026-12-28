@@ -201,13 +201,13 @@ h1, h2, p { margin: 0; }
 /* ---------- FOCO DO TECLADO: contorno sempre visível ---------- */
 a:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
 
-/* ---------- MENOS MOVIMENTO: respeita a preferência do sistema ---------- */
 /* ---------- TELAS ESTREITAS (até 370 px): um pouco menos de respiro no card principal ---------- */
 @media (max-width: 370px) {
   .principal { padding: 18px 16px; }
   .botao { padding: 0 12px; }
 }
 
+/* ---------- MENOS MOVIMENTO: respeita a preferência do sistema ---------- */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
