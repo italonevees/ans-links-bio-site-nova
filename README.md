@@ -1,65 +1,55 @@
 <p align="center">
-  <img src="docs/readme/capa.webp" alt="Página de links da A Nova Saúde, com o Dr. William Araujo, fundador" width="100%">
+  <img src="docs/v2/img/capa.webp" alt="Página de links da A Nova Saúde, versão 2: a mesma página, mais direta. Com o Dr. William Araujo, fundador" width="100%">
 </p>
 
 <h1 align="center">A Nova Saúde · Página de links</h1>
 
 <p align="center">
-  Uma página de links feita à mão em HTML, CSS e JavaScript puros, que transforma o clique na bio do Instagram num caminho organizado.<br>
-  Esta é a documentação de <strong>como</strong> e <strong>por que</strong> ela foi construída.
+  A página do link da bio do Instagram da A Nova Saúde, feita à mão em HTML, CSS e JavaScript puros.<br>
+  Cada visitante encontra o próximo passo certo em segundos, numa página rápida no 4G e fácil de manter.
 </p>
 
-> **Versão atual: v2.** Este estudo de caso conta a construção da v1 (marcada como `v1.0`). O que mudou na v2 está na [documentação da v2](docs/v2/README.md). As seções [Arquitetura](#arquitetura) e [Rodar e manter](#rodar-e-manter) já descrevem o código de hoje.
-
 <p align="center">
+  <img alt="Versão" src="https://img.shields.io/badge/versão-2.0%20em%20desenvolvimento-04B4FC?style=flat-square">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-semântico-0D4A8A?style=flat-square&logo=html5&logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-puro-1A6CB5?style=flat-square&logo=css3&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-vanilla-04B4FC?style=flat-square&logo=javascript&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-deploy-002A40?style=flat-square&logo=vercel&logoColor=white">
-  <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse-99%20·%20100%20·%20100%20·%20100-22D07A?style=flat-square&logo=lighthouse&logoColor=white">
+  <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse%20(v1)-99%20·%20100%20·%20100%20·%20100-22D07A?style=flat-square&logo=lighthouse&logoColor=white">
 </p>
+
+> **Status:** a v2 está codada e em revisão. Ela vai ao ar quando as páginas de cadastro da aula e do grupo VIP, o quiz do Desincha e Desinflama e o WhatsApp do suporte estiverem prontos. A v1 está guardada na marca [`v1.0`](https://github.com/italonevees/ans-links-bio-site-nova/tree/v1.0).
 
 ---
 
 ## Índice
 
 1. [Em resumo](#em-resumo)
-2. [O desafio](#o-desafio)
-3. [Como pensamos](#como-pensamos)
-4. [O que a pessoa vê, de cima para baixo](#o-que-a-pessoa-vê-de-cima-para-baixo)
-5. [Identidade visual](#identidade-visual)
-6. [Decisões de projeto e o porquê](#decisões-de-projeto-e-o-porquê)
-7. [Arquitetura](#arquitetura)
-8. [Qualidade: performance, acessibilidade e segurança](#qualidade-performance-acessibilidade-e-segurança)
-9. [Como medimos cada clique](#como-medimos-cada-clique)
-10. [Rodar e manter](#rodar-e-manter)
-11. [Versão 2](#versão-2-o-redesign)
-12. [Ferramentas, autoria e direitos](#ferramentas-autoria-e-direitos)
+2. [A página, de cima para baixo](#a-página-de-cima-para-baixo)
+3. [Jornada e cadastros](#jornada-e-cadastros)
+4. [Identidade visual](#identidade-visual)
+5. [Decisões principais](#decisões-principais)
+6. [Arquitetura](#arquitetura)
+7. [Qualidade: performance, acessibilidade e segurança](#qualidade-performance-acessibilidade-e-segurança)
+8. [Como medimos cada clique](#como-medimos-cada-clique)
+9. [Rodar e manter](#rodar-e-manter)
+10. [Versões e documentação](#versões-e-documentação)
+11. [Ferramentas, autoria e direitos](#ferramentas-autoria-e-direitos)
 
 ---
 
 ## Em resumo
 
-A página abre no link da bio do Instagram da A Nova Saúde, escola de saúde fundada pelo Dr. William Araujo. São um arquivo HTML, uma folha de estilo e dois arquivos de JavaScript, sem framework e sem etapa de build.
+O link da bio é a única porta clicável de um perfil no Instagram. Esta página organiza esse clique: a escola e o botão principal na primeira tela, logo abaixo os dois protocolos de entrada, e depois os caminhos para quem ainda não está pronto e para quem já é aluno.
 
-| Medida (v1) | Resultado |
+| | |
 |---|---|
-| Lighthouse no celular | **99** Performance · **100** Acessibilidade · **100** Boas práticas · **100** SEO |
-| Peso total | ~358 KB (era ~622 KB antes das imagens em WebP) |
-| Texto na tela | 0,8 s, com fontes guardadas no projeto |
-| Mudança de layout | 0: nada "pula" enquanto carrega |
-| Segurança | CSP rígida, HSTS, proteção contra iframe, nenhum script embutido no HTML |
-| Rastreio | UTM automática em todos os botões |
-
-**Stack:** HTML5 semântico · CSS3 puro · JavaScript sem bibliotecas · Vercel.
-
----
-
-## O desafio
-
-O link da bio é a única porta clicável de um perfil no Instagram. Quando cai num lugar genérico, quem chegou não sabe o que fazer e vai embora.
-
-O objetivo foi fazer cada visitante encontrar o próximo passo certo em segundos, numa página com a cara da marca, rápida no 4G e fácil de manter por quem não é programador.
+| **O que é** | Página de links da A Nova Saúde, escola de saúde fundada pelo Dr. William Araujo |
+| **Para quem** | Quem chega pelo link da bio, no celular, dentro do navegador do Instagram |
+| **Stack** | HTML5 semântico · CSS3 puro · JavaScript sem bibliotecas · Vercel |
+| **Sem** | Framework, etapa de build, banco de dados, cookies |
+| **Rastreio** | UTM automática em todos os botões |
+| **Segurança** | CSP rígida, HSTS, proteção contra iframe, nenhum script embutido no HTML |
 
 **Restrições que guiaram o projeto:**
 
@@ -70,89 +60,69 @@ O objetivo foi fazer cada visitante encontrar o próximo passo certo em segundos
 
 ---
 
-## Como pensamos
+## A página, de cima para baixo
 
-Quem clica na bio chega em momentos diferentes. A página foi desenhada para dois públicos: quem ainda não é aluno (o principal) e quem já é. Cada um encontra o seu caminho sem precisar procurar, e nenhum clique fica sem próximo passo.
+<p align="center">
+  <img src="docs/v2/img/pagina.webp" alt="A página inteira no celular: topo com a foto do Dr. William e a frase com marca-texto azul; card com o botão verde Quero entrar na Nova Saúde, acima da linha amarela do fim da primeira tela; protocolos Zero Toxina e Desincha e Desinflama; aula gratuita; grupo VIP; marcas VermeFree e Botanika; suporte pelo WhatsApp; rodapé com o Instagram do fundador e o CRM" width="340">
+</p>
 
-```mermaid
-flowchart TD
-    IG["Instagram · link da bio"] --> P["Página de links · uma tela só"]
-    P --> N["Ainda não é aluno<br/><i>público principal</i>"]
-    P --> A["Já é aluno<br/><i>público secundário</i>"]
-    N --> N1["Plataforma<br/>objetivo nº 1: virar aluno"]
-    N --> N2["Campanha ativa<br/>ação do momento, com prazo"]
-    N --> N3["Aula gratuita<br/>segunda chance"]
-    N --> N4["Grupo VIP<br/>fica por perto"]
-    A --> A1["Fale com nosso time<br/>suporte no WhatsApp"]
-    A --> A2["Marcas parceiras<br/>indicações da escola"]
-    A --> A3["Instagram do fundador<br/>reforça a autoridade"]
-
-    classDef destaque fill:#04B4FC,stroke:#04B4FC,color:#002A40
-    classDef caixa fill:#0D4A8A,stroke:#1A6CB5,color:#FFFFFF
-    class N1 destaque
-    class IG,P,N,A,N2,N3,N4,A1,A2,A3 caixa
-```
-
-O caminho de quem ainda não é aluno vem primeiro na página e tem o único destaque forte. Quem já é aluno sabe o que procura e encontra logo abaixo.
-
----
-
-## O que a pessoa vê, de cima para baixo
+<p align="center"><sub>A linha amarela marca o fim da primeira tela no navegador do Instagram: o botão principal fica acima dela.</sub></p>
 
 Um funil curto, do clique mais importante para o menos importante. Cada bloco tem um papel; se um bloco novo entra, outro precisa justificar por que fica.
 
+| # | Bloco | Para onde leva | Por que está aqui |
+|---|---|---|---|
+| 1 | **Topo:** foto do fundador e a frase "Faça parte da comunidade mais saudável do Brasil" | — | Autoridade e promessa no primeiro segundo, em cerca de 360 px |
+| 2 | **Entrar na Nova Saúde:** o único botão verde da página | Página de venda da plataforma | É o objetivo nº 1, então nunca disputa atenção |
+| — | **Campanha**, só quando houver | Oferta da ação | Ação com prazo pede urgência; sem campanha, o bloco some |
+| 3 | **Protocolos do Dr. William** | Zero Toxina: página de venda · Desincha e Desinflama: quiz | Dois produtos de entrada concentram o clique de quem quer comprar |
+| 4 | **Aula gratuita** | Página de cadastro da aula | Segunda chance para quem ainda não está pronto |
+| 5 | **Grupo VIP** | Página de cadastro do VIP | Mantém por perto quem não comprou |
+| 6 | **Marcas parceiras** | Loja de cada marca | Indicações da escola, em cards compactos |
+| 7 | **Fale com nosso time** | WhatsApp com mensagem pronta | Para quem já é aluno, que sabe procurar |
+| 8 | **Rodapé:** Instagram do fundador, CRM e aviso educativo | Instagram do Dr. William | Fechamento e conformidade com as regras médicas |
+
+---
+
+## Jornada e cadastros
+
 <p align="center">
-  <img src="docs/readme/telas.webp" alt="Três telas da página no celular: topo e plataforma; aula gratuita, grupo VIP e suporte; parceiros e carrossel de produtos" width="100%">
+  <img src="docs/v2/img/jornada.webp" alt="Jornada: da bio da A Nova Saúde saem oito botões. Aula gratuita passa pelo cadastro da aula até a aula gravada; grupo VIP passa pelo cadastro do VIP até o convite no WhatsApp; os protocolos e os demais vão direto ao destino" width="100%">
 </p>
 
-| # | Bloco | Por que está aqui |
-|---|---|---|
-| 1 | **Topo:** foto do fundador que se apaga no azul da marca, com a frase "Faça parte da comunidade mais saudável do Brasil" | Autoridade e promessa no primeiro segundo |
-| 2 | **Plataforma:** o card mais forte, com o único botão cheio da página | É o objetivo nº 1, então nunca disputa atenção |
-| 3 | **Campanha ativa**, só quando houver | Ação com prazo pede urgência; sem campanha, o bloco some |
-| 4 | **Aula gratuita** | Segunda chance para quem ainda não está pronto para comprar |
-| 5 | **Grupo VIP** | Mantém por perto quem não comprou e avisa das próximas ações |
-| 6 | **Fale com nosso time** | Caminho direto para quem já é aluno ou tem dúvida |
-| 7 | **Marcas parceiras** | Indicações da escola, depois dos caminhos da própria marca |
-| 8 | **Carrossel de produtos** | Mostra a variedade de conteúdos sem alongar a página |
-| 9 | **Rodapé:** Instagram do fundador, CRM e aviso educativo | Fechamento e conformidade com as regras médicas |
+- **A bio não guarda dados.** O cadastro da aula e do grupo VIP acontece numa página externa; a página continua estática, rápida e sem formulário.
+- **Cada cadastro tem link e UTM próprios**, para comparar qual caminho traz mais contatos.
+- **Os protocolos vêm antes da aula.** A página sugere a compra primeiro; aula e grupo VIP ficam para quem ainda não está pronto.
 
 ---
 
 ## Identidade visual
 
-A página conversa com o lugar de onde vem o clique: as artes do perfil da A Nova Saúde no Instagram.
+A página adota a identidade das páginas de venda da A Nova Saúde: quem clica na bio e cai na página de venda não estranha a troca.
 
 <p align="center">
-  <img src="docs/readme/marca.webp" alt="Paleta de cores, tipografia e hierarquia dos botões da página" width="100%">
+  <img src="docs/v2/img/marca.webp" alt="Identidade: fundo #050611, azul da marca #005EFF, ciano #04B4FC, ação #22FF66 e alerta #F11F1F; Poppins nos títulos com marca-texto azul e Inter nos textos; um único botão verde" width="100%">
 </p>
 
-- **Cores:** azul-escuro `#0D4A8A` no fundo, azul médio `#1A6CB5` nos cards, ciano `#04B4FC` só nos destaques, marinho `#002A40` para texto sobre claro.
-- **Tipografia:** Playfair Display nos títulos (negrito e itálico) e Inter no corpo, botões e rótulos.
-- **Hierarquia dos botões:** um único botão cheio, depois borda ciano, depois contorno. Os parceiros usam as próprias cores.
+- **Cores:** fundo `#050611` que se abre num degradê azul, azul da marca `#005EFF` no marca-texto, ciano `#04B4FC` em rótulos e setas, verde `#22FF66` **só** no botão principal, vermelho `#F11F1F` **só** na campanha.
+- **Tipografia:** Poppins nos títulos e botões, Inter nos textos.
+- **Regra do verde:** aparece uma vez por tela. Se dois elementos pedirem verde, um deles está errado.
 
 ---
 
-## Decisões de projeto e o porquê
+## Decisões principais
 
-Toda escolha da página tem um motivo escrito. Se um motivo deixa de valer, a decisão é revista.
+Toda escolha tem um motivo escrito. As 16 decisões completas, com o que foi descartado, estão na [documentação da v2](docs/v2/README.md#3-decisões-e-o-porquê).
 
-| Área | Decisão | Por quê |
-|---|---|---|
-| Estratégia | Estrutura curta, um papel por bloco | Página de links perde força quando vira lista |
-| Estratégia | Plataforma acima de tudo, com um único botão cheio | Hierarquia clara: o objetivo nº 1 nunca disputa atenção |
-| Estratégia | Aula gratuita e grupo VIP como segunda e terceira chance | Captura e retém quem ainda não está pronto para comprar |
-| Estratégia | Parceiros como indicação, sem cupom | Mantém o foco na escola e preserva a exclusividade de quem já é aluno |
-| Estratégia | Bloco de campanha que liga e desliga | A bio vira vitrine de cada ação sem redesenhar a página |
-| Marca | Identidade das artes do Instagram | A página conversa com o lugar de onde vem o clique |
-| Marca | Topo com a foto do fundador apagando no azul | Autoridade com acabamento premium logo no primeiro segundo |
-| Código | Links e UTMs centralizados em `js/links.js` | Um lugar só para trocar links; UTM sem erro de digitação |
-| Código | Dados em `links.js`, lógica em `main.js` | Trocar um link não arrisca quebrar a lógica |
-| Código | HTML, CSS e JS separados, nada embutido | Código organizado e base para uma CSP rígida |
-| Infra | Site estático na Vercel | Rápido, sem custo de servidor, publicado a cada push |
-| Performance | Imagens WebP, fontes locais, carregamento priorizado | Abre rápido no 4G: menos gente desiste antes de clicar |
-| Segurança | Cabeçalhos de segurança no `vercel.json` | Bloqueia código injetado, força HTTPS, impede a página de ser embutida |
-| Compartilhamento | Open Graph com imagem própria | O link enviado no WhatsApp vira um cartão com a cara da marca |
+| Decisão | Por quê |
+|---|---|
+| Topo compacto, cerca de 360 px | O botão principal aparece sem rolar |
+| Verde só no botão principal | Uma cor forte para um clique só |
+| Dois protocolos no lugar de uma vitrine de 17 produtos | Poucas opções concentram o clique; muitas diluem a escolha |
+| Aula e grupo VIP com cadastro próprio | Gera contatos sem guardar dados na bio, e mede cada caminho |
+| Parceiros como indicação, sem cupom | Foco na escola e exclusividade de quem já é aluno |
+| Links e UTMs centralizados em `js/links.js` | Um lugar só para trocar links; UTM sem erro de digitação |
+| Evoluir o código da v1, não começar do zero | Rastreio, segurança e desempenho já estavam prontos |
 
 ---
 
@@ -160,19 +130,17 @@ Toda escolha da página tem um motivo escrito. Se um motivo deixa de valer, a de
 
 Site estático: sem framework, sem build, sem banco de dados. Cada arquivo tem um trabalho só, então dá para mexer num sem medo de quebrar o outro.
 
-<p align="center">
-  <img src="docs/readme/arquitetura.webp" alt="Arquitetura: links.js e main.js alimentam o index.html, que recebe o visual de style.css e fonts; e o caminho VS Code, git push, GitHub, Vercel, no ar" width="100%">
-</p>
-
 ```
-ans-links-bio-site/
-├── index.html      → estrutura e conteúdo
-├── css/style.css   → todo o visual
-├── js/links.js     → todos os links, UTMs e a campanha (editar aqui)
-├── js/main.js      → aplica links e UTMs, liga a campanha
-├── fonts/          → fontes .woff2
-├── img/            → imagens em WebP (capas dos produtos em img/capas/)
+ans-links-bio-site-nova/
+├── index.html      → estrutura e conteúdo, comentados por bloco
+├── css/style.css   → todo o visual (cores e fontes em variáveis)
+├── js/links.js     → todos os links, UTMs, suporte e campanha (editar aqui)
+├── js/main.js      → aplica links e UTMs e liga a campanha
+├── fonts/          → Poppins e Inter em .woff2, guardadas no projeto
+├── img/            → imagens em WebP (capas dos protocolos em img/capas/)
 ├── vercel.json     → cabeçalhos de segurança e cache
+├── SEGURANCA.md    → o vercel.json explicado
+├── CHANGELOG.md    → o que mudou em cada versão
 └── docs/           → documentação da v1 e da v2 (não vai para o site)
 ```
 
@@ -182,26 +150,22 @@ ans-links-bio-site/
 
 ## Qualidade: performance, acessibilidade e segurança
 
-A nota 99 no celular não veio de uma ferramenta mágica: veio de oito escolhas pequenas, cada uma medida.
-
-<p align="center">
-  <img src="docs/readme/qualidade.webp" alt="Notas do Lighthouse: 99 em Performance e 100 em Acessibilidade, Boas práticas e SEO; métricas e cabeçalhos de segurança" width="100%">
-</p>
+A v1 fez **99** em Performance e **100** em Acessibilidade, Boas práticas e SEO no Lighthouse em modo celular. A v2 mantém as mesmas técnicas e será medida quando for ao ar.
 
 | Técnica | Onde | Efeito |
 |---|---|---|
-| Imagens em WebP | `img/` | Página de ~622 KB para ~358 KB |
+| Imagens em WebP | `img/` | Página leve para o 4G |
 | `fetchpriority="high"` na foto do topo | `index.html` | O navegador baixa primeiro o que aparece primeiro |
 | `loading="lazy"` no resto | `index.html` | Imagens abaixo da primeira tela só baixam quando a pessoa rola |
-| `width` e `height` em todas as imagens | `index.html` | O espaço fica reservado: mudança de layout zero |
-| Fontes locais com `preload` | `fonts/` | Texto em 0,8 s, sem depender do Google |
+| `width` e `height` em todas as imagens | `index.html` | O espaço fica reservado: nada "pula" enquanto carrega |
+| Fontes locais com `preload` | `fonts/` | Texto rápido na fonte certa, sem depender do Google |
 | Nenhum script ou estilo dentro do HTML | `index.html` | Permite uma CSP rígida, que bloqueia código injetado |
 | Links externos com `noopener noreferrer` | `main.js` | O destino não controla a aba da página |
 | Cache por tipo de arquivo | `vercel.json` | Fontes por 1 ano, imagens por 30 dias, CSS e JS por 1 hora |
 
-**Acessibilidade:** link "pular para os links", contorno visível no foco do teclado, texto alternativo em todas as imagens e respeito a quem pede menos animação no sistema.
+**Acessibilidade:** link "pular para os links", contorno visível no foco do teclado, texto alternativo nas imagens que informam e respeito a quem pede menos animação no sistema.
 
-**Regra de ouro da segurança:** tudo que vem de fora (pixel, analytics, vídeo) precisa ter o domínio liberado na CSP. O que a página usa é público por natureza, então senha ou token nunca entra no código. Detalhes em [SEGURANCA.md](SEGURANCA.md).
+**Segurança:** tudo que vem de fora (pixel, analytics, vídeo) precisa ter o domínio liberado na CSP. Senha ou token nunca entra no código. Detalhes em [SEGURANCA.md](SEGURANCA.md).
 
 ---
 
@@ -214,11 +178,11 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 | `utm_source` | `instagram` |
 | `utm_medium` | `bio` |
 | `utm_campaign` | `ans-links`, ou o nome da ação quando há campanha ativa |
-| `utm_content` | o nome do botão (`plataforma`, `aula-gratuita`, `grupo-vip`…) |
+| `utm_content` | o nome do botão (`plataforma`, `zero-toxina`, `desincha-e-desinflama`, `aula-gratuita`, `grupo-vip`…) |
 
 - **Link que já tem parâmetros:** o código mantém o que existe e só troca as UTMs antigas.
 - **WhatsApp:** o `wa.me` não guarda UTM, então o link abre com uma mensagem pronta que identifica quem veio pela bio.
-- **Botão sem link:** não vai ao ar quebrado. Ele ganha uma etiqueta visível que denuncia o erro antes de publicar.
+- **Botão sem link:** não vai ao ar quebrado. Ele ganha a etiqueta "link provisório", que denuncia a falta antes de publicar.
 - **Visitas:** Vercel Analytics, sem cookies (liga junto com a publicação).
 
 ---
@@ -242,27 +206,21 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 | Colocar uma campanha no ar | No `js/links.js`, preencher `CAMPANHA` e mudar `ativa: true`. Para tirar: `ativa: false` |
 | Adicionar um protocolo | Capa em `img/capas/` em **.webp** (240×353, qualidade 80). No `index.html`, copiar um card da seção PROTOCOLOS e trocar o `data-link`; no `js/links.js`, uma linha nova em `LINKS` com o mesmo nome |
 | Trocar a miniatura de um card | Em **.webp**, no triplo do tamanho que aparece: aula e VIP com 192×228 (aparecem com 64×76); parceiros com 174×174 (aparecem com 58×58) |
-| Trocar uma imagem | Usar um nome de arquivo novo (ex.: `hero-v2.webp`), porque as imagens ficam 30 dias no cache |
+| Trocar uma imagem que já está no ar | Usar um nome de arquivo novo (ex.: `hero-v2.webp`), porque as imagens ficam 30 dias no cache |
 | Adicionar uma ferramenta externa | Liberar o domínio na CSP do `vercel.json` (ver [SEGURANCA.md](SEGURANCA.md)) |
 
 ---
 
-## Versão 2: o redesign
+## Versões e documentação
 
-A versão 2 redesenha a mesma página sobre o mesmo código, com o processo de sempre: **documentar → desenhar → codar → medir**.
+O projeto evolui por versões, sempre com o mesmo processo: **documentar → desenhar → codar → medir**. Cada decisão nasce numa sessão de perguntas, é escrita com o porquê, desenhada tela por tela e só então vira código, com um commit por etapa.
 
-<p align="center"><a href="docs/v2/README.md"><img src="docs/v2/img/capa.webp" alt="Versão 2: a mesma página, mais direta" width="100%"></a></p>
+| Versão | O que é | Documentação |
+|---|---|---|
+| **v2** · em desenvolvimento | Redesign: topo mais curto, um botão em destaque, dois protocolos, cadastro para a aula e o VIP, identidade das páginas de venda | [docs/v2](docs/v2/README.md): diagnóstico, 16 decisões, estrutura bloco a bloco, jornada e identidade |
+| **v1.0** | A primeira página: plataforma em destaque, aula, VIP, suporte, parceiros e carrossel de produtos | [docs/v1](docs/v1/README.md): o estudo de caso completo · código na marca [`v1.0`](https://github.com/italonevees/ans-links-bio-site-nova/tree/v1.0) |
 
-**→ [Documentação completa da v2](docs/v2/README.md):** diagnóstico, decisões com o porquê, estrutura bloco a bloco, jornada com os cadastros, identidade nova e a prévia da página inteira.
-
-- **Topo mais curto**, para o botão principal aparecer sem rolar.
-- **Card principal enxuto:** título, uma linha e o botão.
-- **Dois protocolos de entrada logo abaixo**, Zero Toxina e Desincha e Desinflama, no lugar do carrossel de produtos.
-- **Aula gratuita e grupo VIP com cadastro próprio e miniatura**, para medir qual caminho traz mais contatos.
-- **Parceiros em cards compactos** e suporte com o símbolo do WhatsApp, deixando a página mais curta.
-- **Identidade das páginas de venda:** fundo preto, azul da marca, Poppins e um único botão verde.
-
-Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho, é desenhada tela por tela e só então vira código, com um commit por etapa. As notas do Lighthouse da v2 serão medidas quando ela for ao ar.
+O que mudou em cada versão, item por item, está no [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -272,7 +230,7 @@ Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho
 |---|---|
 | Sabatina, desenho e documentação | Claude e Paper |
 | Código | VS Code com Live Server |
-| Imagens | Python + Pillow para converter em WebP |
+| Imagens | WebP gerado a partir das fotos originais |
 | Versões | Git e GitHub |
 | Hospedagem | Vercel |
 
