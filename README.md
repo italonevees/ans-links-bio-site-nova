@@ -9,6 +9,8 @@
   Esta é a documentação de <strong>como</strong> e <strong>por que</strong> ela foi construída.
 </p>
 
+> **Versão atual: v2.** Este estudo de caso conta a construção da v1 (marcada como `v1.0`). O que mudou na v2 está na [documentação da v2](docs/v2/README.md). As seções [Arquitetura](#arquitetura) e [Rodar e manter](#rodar-e-manter) já descrevem o código de hoje.
+
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-semântico-0D4A8A?style=flat-square&logo=html5&logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-puro-1A6CB5?style=flat-square&logo=css3&logoColor=white">
@@ -40,7 +42,7 @@
 
 A página abre no link da bio do Instagram da A Nova Saúde, escola de saúde fundada pelo Dr. William Araujo. São um arquivo HTML, uma folha de estilo e dois arquivos de JavaScript, sem framework e sem etapa de build.
 
-| Medida | Resultado |
+| Medida (v1) | Resultado |
 |---|---|
 | Lighthouse no celular | **99** Performance · **100** Acessibilidade · **100** Boas práticas · **100** SEO |
 | Peso total | ~358 KB (era ~622 KB antes das imagens em WebP) |
@@ -167,11 +169,11 @@ ans-links-bio-site/
 ├── index.html      → estrutura e conteúdo
 ├── css/style.css   → todo o visual
 ├── js/links.js     → todos os links, UTMs e a campanha (editar aqui)
-├── js/main.js      → aplica links e UTMs, liga a campanha, carrossel
+├── js/main.js      → aplica links e UTMs, liga a campanha
 ├── fonts/          → fontes .woff2
-├── img/            → imagens em WebP
+├── img/            → imagens em WebP (capas dos produtos em img/capas/)
 ├── vercel.json     → cabeçalhos de segurança e cache
-└── docs/           → documentação (não vai para o site)
+└── docs/           → documentação da v1 e da v2 (não vai para o site)
 ```
 
 **Do editor ao ar:** VS Code com Live Server → `git push` → GitHub → Vercel aplica segurança e cache → no ar em cerca de 1 minuto.
@@ -232,13 +234,14 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 
 > No Live Server, os cabeçalhos do `vercel.json` não se aplicam. Eles só valem na Vercel.
 
-**Manter:** cada bloco está marcado no `index.html` com um comentário `<!-- ===== NOME ===== -->`, e o visual fica em `css/style.css` com o mesmo nome.
+**Manter:** cada bloco está marcado no `index.html` com um comentário `<!-- ===== NOME ===== -->`, e o visual fica em `css/style.css`, também dividido por bloco (`/* ---------- NOME ---------- */`).
 
 | Quero… | Como fazer |
 |---|---|
 | Trocar o link de um botão | No `js/links.js`, trocar só a `url` dele (link limpo, sem UTM). A UTM é montada sozinha |
 | Colocar uma campanha no ar | No `js/links.js`, preencher `CAMPANHA` e mudar `ativa: true`. Para tirar: `ativa: false` |
-| Adicionar um produto novo | Capa em `img/capas/` em **.webp** (240×353, qualidade 80) e uma linha no carrossel |
+| Adicionar um protocolo | Capa em `img/capas/` em **.webp** (240×353, qualidade 80). No `index.html`, copiar um card da seção PROTOCOLOS e trocar o `data-link`; no `js/links.js`, uma linha nova em `LINKS` com o mesmo nome |
+| Trocar a miniatura de um card | Em **.webp**, no triplo do tamanho que aparece: aula e VIP com 192×228 (aparecem com 64×76); parceiros com 174×174 (aparecem com 58×58) |
 | Trocar uma imagem | Usar um nome de arquivo novo (ex.: `hero-v2.webp`), porque as imagens ficam 30 dias no cache |
 | Adicionar uma ferramenta externa | Liberar o domínio na CSP do `vercel.json` (ver [SEGURANCA.md](SEGURANCA.md)) |
 
@@ -259,7 +262,7 @@ A versão 2 redesenha a mesma página sobre o mesmo código, com o processo de s
 - **Parceiros em cards compactos** e suporte com o símbolo do WhatsApp, deixando a página mais curta.
 - **Identidade das páginas de venda:** fundo preto, azul da marca, Poppins e um único botão verde.
 
-Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho, é desenhada tela por tela e só então vira código, com um commit por etapa.
+Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho, é desenhada tela por tela e só então vira código, com um commit por etapa. As notas do Lighthouse da v2 serão medidas quando ela for ao ar.
 
 ---
 
