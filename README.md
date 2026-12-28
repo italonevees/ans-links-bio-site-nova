@@ -248,6 +248,10 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 
 A primeira versão está no ar, e a segunda já está sendo desenhada. O processo é sempre o mesmo: **documentar → desenhar → codar → medir**.
 
+<p align="center"><a href="docs/v2/README.md"><img src="docs/v2/img/capa.webp" alt="Versão 2: a mesma página, mais direta" width="100%"></a></p>
+
+**→ [Documentação completa da v2](docs/v2/README.md):** diagnóstico, decisões com o porquê, estrutura bloco a bloco, jornada com os cadastros e identidade nova.
+
 - **Topo mais curto**, para o botão principal aparecer sem rolar.
 - **Card principal enxuto:** título, uma linha e o botão.
 - **Cadastro antes da aula gratuita e do grupo VIP**, cada um na sua página, para medir qual caminho traz mais contatos.
