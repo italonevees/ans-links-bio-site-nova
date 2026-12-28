@@ -26,7 +26,7 @@
 |---|---|---|
 | 1. [Por que refazer](#1-por-que-refazer) | 4. [Da v1 para a v2](#4-da-v1-para-a-v2-bloco-por-bloco) | 7. [Etapas de trabalho](#7-etapas-de-trabalho) |
 | 2. [O que entra e o que fica de fora](#2-o-que-entra-e-o-que-fica-de-fora) | 5. [Jornada e cadastros](#5-jornada-e-cadastros) | 8. [Critérios de qualidade](#8-critérios-de-qualidade) |
-| 3. [Decisões e o porquê](#3-decisões-e-o-porquê) | 6. [Identidade visual](#6-identidade-visual) | 9. [Histórico](#9-histórico) |
+| 3. [Decisões e o porquê](#3-decisões-e-o-porquê) | 6. [Identidade visual](#6-identidade-visual) | |
 
 ---
 
@@ -62,7 +62,7 @@ A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do d
 
 ## 3. Decisões e o porquê
 
-Fechadas numa sabatina de quatro rodadas e revistas durante o desenho (D9 e D16). Cada uma diz o que foi decidido, por quê e o que ficou de fora.
+Fechadas numa sabatina de quatro rodadas e no desenho das telas. Cada uma diz o que foi decidido, por quê e o que ficou de fora.
 
 | # | Decisão | Por quê | Descartado |
 |---|---|---|---|
@@ -83,9 +83,7 @@ Fechadas numa sabatina de quatro rodadas e revistas durante o desenho (D9 e D16)
 | D15 | Evoluir o projeto que já existe | Rastreio, segurança e nota 99 já estão prontos | Uma página nova do zero |
 | D16 | Aula e grupo VIP com miniatura; suporte com o símbolo do WhatsApp | Imagem diz o que é antes do texto: vídeo com play, grupo do Dr. William no WhatsApp | Ícones genéricos (play e estrela) |
 
-> **Decisão revista:** a D2 substitui a escolha da v1 ("identidade das artes do Instagram"). Na v1, a página conversava com o lugar de onde vem o clique; na v2, ela conversa com o lugar para onde o clique vai. O registro fica no [histórico](#9-histórico).
-
-> **Decisão revista:** a D9 trocava a lista de links por um carrossel com os 17 produtos. No desenho, a escolha mudou: a bio passa a divulgar só os dois protocolos de entrada, cada um com botão próprio, logo depois do card principal e antes da aula gratuita.
+> **Decisão revista:** a D2 substitui a escolha da v1 ("identidade das artes do Instagram"). Na v1, a página conversava com o lugar de onde vem o clique; na v2, ela conversa com o lugar para onde o clique vai.
 
 ---
 
@@ -159,7 +157,7 @@ Quatro fases. A próxima só começa com a aprovação da anterior.
 
 <p align="center"><img src="img/etapas.webp" alt="Quatro fases: documentar, desenhar, codar e publicar e medir, com aprovações entre elas; e o caminho de uma decisão: sabatina, plano, desenho, código, decisões no README" width="100%"></p>
 
-1. **Documentar.** Este documento. A v1 fica marcada como `v1.0` no Git antes de qualquer mudança, para a comparação ficar no histórico.
+1. **Documentar.** Este documento. A v1 fica marcada como `v1.0` no Git antes de qualquer mudança, para a comparação ficar no histórico do Git.
 2. **Desenhar.** Uma tela por bloco, com as telas da v1 ao lado para comparar.
 3. **Codar.** Cada bloco aprovado vira um commit: variáveis de cor e fonte primeiro, depois uma seção por vez, por último os links no `js/links.js`.
 4. **Publicar e medir.** Deploy na Vercel, teste no navegador do Instagram, Lighthouse e cabeçalhos de segurança conferidos, e cliques por botão comparados com a v1.
@@ -182,20 +180,6 @@ O padrão que a v2 cumpre em cada publicação, o mesmo da v1:
 | Compartilhamento | Cartão do link conferido no WhatsApp |
 | Publicidade médica | CRM e aviso educativo sempre visíveis |
 | Documentação | [README principal](../../README.md) e decisões de projeto em dia |
-
----
-
-## 9. Histórico
-
-| Data | O que aconteceu |
-|---|---|
-| 22/12/2026 | v1 no ar: Lighthouse 99 · 100 · 100 · 100 |
-| 27/12/2026 | Sabatina de quatro rodadas fecha as decisões D1 a D15 |
-| 27/12/2026 | Telas da v1 separadas lado a lado no desenho, para comparar |
-| 28/12/2026 | Documentação da v2 publicada; início do desenho |
-| 28/12/2026 | Oito telas desenhadas e a página inteira montada: o botão principal fica acima da dobra |
-| 28/12/2026 | D9 revista: sai o carrossel de produtos, entram os botões do Zero Toxina e do Desincha e Desinflama |
-| 28/12/2026 | Protocolos sobem para antes da aula; aula e grupo VIP ganham miniatura e o suporte, o símbolo do WhatsApp (D16) |
 
 ---
 
