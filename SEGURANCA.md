@@ -23,7 +23,7 @@ Este guia explica o arquivo `vercel.json`. Ele **só vale quando a página estiv
 | `default-src 'self'` | só nossos arquivos | padrão: tudo bloqueado, menos o que é nosso |
 | `script-src 'self'` | `js/links.js` e `js/main.js` | **nenhum** script inline ou de fora |
 | `style-src 'self'` | só o `css/style.css` | |
-| `font-src 'self'` | só as fontes da pasta `fonts/` (Playfair e Inter, guardadas no projeto) | |
+| `font-src 'self'` | só as fontes da pasta `fonts/` (Poppins e Inter, guardadas no projeto) | |
 | `img-src 'self' data:` | nossas imagens | |
 | `connect-src 'self'` | Vercel Analytics (mesmo domínio) | |
 | `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`, `frame-ancestors 'none'` | nada | fecha portas que a página não usa |
