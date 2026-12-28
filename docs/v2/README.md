@@ -32,7 +32,7 @@
 
 ## 1. Por que refazer
 
-A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do desenho atrapalham quem decide em segundos.
+A v1 está pronta e funciona. Olhando a página no navegador do Instagram, onde chega o público da bio, três detalhes do desenho atrapalham quem decide em segundos.
 
 <p align="center"><img src="img/diagnostico.webp" alt="Diagnóstico da v1: no navegador do Instagram cabem cerca de 650 px por tela; o topo ocupa 560 px e o botão principal fica abaixo da dobra. Três problemas: topo alto, card principal longo e parceiros ocupando quase uma tela" width="100%"></p>
 
