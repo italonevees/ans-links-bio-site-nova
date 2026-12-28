@@ -219,7 +219,7 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 - **Link que já tem parâmetros:** o código mantém o que existe e só troca as UTMs antigas.
 - **WhatsApp:** o `wa.me` não guarda UTM, então o link abre com uma mensagem pronta que identifica quem veio pela bio.
 - **Botão sem link:** não vai ao ar quebrado. Ele ganha uma etiqueta visível que denuncia o erro antes de publicar.
-- **Visitas:** Vercel Analytics, sem cookies.
+- **Visitas:** Vercel Analytics, sem cookies (liga junto com a publicação).
 
 ---
 
