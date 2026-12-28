@@ -20,6 +20,7 @@ Redesign da página sobre o mesmo código. O porquê de cada mudança está em [
 - Card principal enxuto: título, uma linha e o botão.
 - Parceiros em cards compactos, de cerca de 290 para 84 px, com os produtos centralizados na miniatura.
 - Suporte desce para o fim da página.
+- Página mais leve: de ~358 KB para 233 KB. No Lighthouse em modo celular, 98 em Performance e 100 em Acessibilidade, Boas práticas e SEO.
 - README principal passa a apresentar a v2; o estudo de caso da v1 vai para `docs/v1/`.
 
 ### Removido

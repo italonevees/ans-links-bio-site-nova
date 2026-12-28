@@ -175,7 +175,7 @@ O padrão que a v2 cumpre em cada publicação, o mesmo da v1:
 | Links | Todos no `js/links.js`, cada um com UTM própria, inclusive as duas páginas de cadastro |
 | Primeira tela | Botão principal visível sem rolar no iPhone e no Android, dentro do navegador do Instagram |
 | Cores | Verde só no botão principal; vermelho só na campanha |
-| Desempenho | Lighthouse no celular com Performance 90 ou mais (v1: 99) |
+| Desempenho | Lighthouse no celular com Performance 90 ou mais (v1: 99 · v2: 98, medida local) |
 | Segurança | Nota A ou A+ no securityheaders.com e nenhum erro de CSP no Console |
 | Compartilhamento | Cartão do link conferido no WhatsApp |
 | Publicidade médica | CRM e aviso educativo sempre visíveis |

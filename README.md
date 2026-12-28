@@ -15,7 +15,7 @@
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-puro-1A6CB5?style=flat-square&logo=css3&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-vanilla-04B4FC?style=flat-square&logo=javascript&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-deploy-002A40?style=flat-square&logo=vercel&logoColor=white">
-  <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse%20(v1)-99%20·%20100%20·%20100%20·%20100-22D07A?style=flat-square&logo=lighthouse&logoColor=white">
+  <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse-98%20·%20100%20·%20100%20·%20100-22D07A?style=flat-square&logo=lighthouse&logoColor=white">
 </p>
 
 > **Status:** a v2 está codada e em revisão. Ela vai ao ar quando as páginas de cadastro da aula e do grupo VIP, o quiz do Desincha e Desinflama e o WhatsApp do suporte estiverem prontos. A v1 está guardada na marca [`v1.0`](https://github.com/italonevees/ans-links-bio-site-nova/tree/v1.0).
@@ -48,6 +48,7 @@ O link da bio é a única porta clicável de um perfil no Instagram. Esta págin
 | **Para quem** | Quem chega pelo link da bio, no celular, dentro do navegador do Instagram |
 | **Stack** | HTML5 semântico · CSS3 puro · JavaScript sem bibliotecas · Vercel |
 | **Sem** | Framework, etapa de build, banco de dados, cookies |
+| **Velocidade** | Lighthouse no celular: **98** Performance · **100** Acessibilidade, Boas práticas e SEO · texto em 0,9 s · 233 KB |
 | **Rastreio** | UTM automática em todos os botões |
 | **Segurança** | CSP rígida, HSTS, proteção contra iframe, nenhum script embutido no HTML |
 
@@ -150,7 +151,23 @@ ans-links-bio-site-nova/
 
 ## Qualidade: performance, acessibilidade e segurança
 
-A v1 fez **99** em Performance e **100** em Acessibilidade, Boas práticas e SEO no Lighthouse em modo celular. A v2 mantém as mesmas técnicas e será medida quando for ao ar.
+A página precisa abrir rápido no navegador do Instagram, onde a paciência é curta e a conexão nem sempre ajuda. Cada técnica abaixo foi escolhida por isso e medida.
+
+<p align="center">
+  <img src="docs/v2/img/velocidade.webp" alt="Velocidade da v2 no Lighthouse em modo celular: 98 em Performance e 100 em Acessibilidade, Boas práticas e SEO; primeiro conteúdo em 0,9 s, maior conteúdo em 2,3 s, mudança de layout 0, bloqueio 0 ms e peso total de 233 KB, contra cerca de 358 KB na v1; e os cabeçalhos de segurança do vercel.json" width="100%">
+</p>
+
+| Medida | v1 | v2 | O que significa |
+|---|---|---|---|
+| Performance | 99 | **98** | Nota geral de velocidade no celular |
+| Acessibilidade · Boas práticas · SEO | 100 · 100 · 100 | **100 · 100 · 100** | Sem nenhum ponto a corrigir |
+| Primeiro conteúdo | 0,8 s | **0,9 s** | Quando o texto aparece |
+| Maior conteúdo | 2,2 s | **2,3 s** | Quando a foto do topo termina de carregar |
+| Mudança de layout | 0 | **0** | Nada "pula" enquanto carrega |
+| Bloqueio | 0 ms | **0 ms** | A página responde ao toque na hora |
+| Peso total | ~358 KB | **233 KB** | Menos dados para baixar no 4G: sem o carrossel de 17 capas |
+
+<sub>Lighthouse 12 em modo celular, com 4G simulado; na v2, mediana de três medições feitas localmente, antes da publicação. A v2 será medida de novo no ar, com os cabeçalhos da Vercel.</sub>
 
 | Técnica | Onde | Efeito |
 |---|---|---|
