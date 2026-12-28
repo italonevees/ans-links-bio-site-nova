@@ -31,7 +31,7 @@
 8. [Qualidade: performance, acessibilidade e segurança](#qualidade-performance-acessibilidade-e-segurança)
 9. [Como medimos cada clique](#como-medimos-cada-clique)
 10. [Rodar e manter](#rodar-e-manter)
-11. [Próxima versão](#próxima-versão-o-redesign-em-andamento)
+11. [Versão 2](#versão-2-o-redesign)
 12. [Ferramentas, autoria e direitos](#ferramentas-autoria-e-direitos)
 
 ---
@@ -244,18 +244,20 @@ Cada botão sai da página com UTM própria, montada pelo código. Ninguém digi
 
 ---
 
-## Próxima versão: o redesign em andamento
+## Versão 2: o redesign
 
-A primeira versão está no ar, e a segunda já está sendo desenhada. O processo é sempre o mesmo: **documentar → desenhar → codar → medir**.
+A versão 2 redesenha a mesma página sobre o mesmo código, com o processo de sempre: **documentar → desenhar → codar → medir**.
 
 <p align="center"><a href="docs/v2/README.md"><img src="docs/v2/img/capa.webp" alt="Versão 2: a mesma página, mais direta" width="100%"></a></p>
 
-**→ [Documentação completa da v2](docs/v2/README.md):** diagnóstico, decisões com o porquê, estrutura bloco a bloco, jornada com os cadastros e identidade nova.
+**→ [Documentação completa da v2](docs/v2/README.md):** diagnóstico, decisões com o porquê, estrutura bloco a bloco, jornada com os cadastros, identidade nova e a prévia da página inteira.
 
 - **Topo mais curto**, para o botão principal aparecer sem rolar.
 - **Card principal enxuto:** título, uma linha e o botão.
-- **Cadastro antes da aula gratuita e do grupo VIP**, cada um na sua página, para medir qual caminho traz mais contatos.
-- **Parceiros em cards compactos**, deixando a página mais curta.
+- **Dois protocolos de entrada logo abaixo**, Zero Toxina e Desincha e Desinflama, no lugar do carrossel de produtos.
+- **Aula gratuita e grupo VIP com cadastro próprio e miniatura**, para medir qual caminho traz mais contatos.
+- **Parceiros em cards compactos** e suporte com o símbolo do WhatsApp, deixando a página mais curta.
+- **Identidade das páginas de venda:** fundo preto, azul da marca, Poppins e um único botão verde.
 
 Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho, é desenhada tela por tela e só então vira código, com um commit por etapa.
 

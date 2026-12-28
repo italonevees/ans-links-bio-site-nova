@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Versão" src="https://img.shields.io/badge/versão-2.0-04B4FC?style=flat-square">
-  <img alt="Status" src="https://img.shields.io/badge/status-em%20desenho-FFD166?style=flat-square">
+  <img alt="Decisões" src="https://img.shields.io/badge/decisões-D1%20a%20D16-FFD166?style=flat-square">
   <img alt="Processo" src="https://img.shields.io/badge/processo-documentar%20→%20desenhar%20→%20codar%20→%20medir-0D4A8A?style=flat-square">
   <img alt="Base" src="https://img.shields.io/badge/base-v1%20·%20Lighthouse%2099-22D07A?style=flat-square">
 </p>
@@ -25,7 +25,7 @@
 | Estratégia | Desenho | Execução |
 |---|---|---|
 | 1. [Por que refazer](#1-por-que-refazer) | 4. [Da v1 para a v2](#4-da-v1-para-a-v2-bloco-por-bloco) | 7. [Etapas de trabalho](#7-etapas-de-trabalho) |
-| 2. [O que entra e o que fica de fora](#2-o-que-entra-e-o-que-fica-de-fora) | 5. [Jornada e cadastros](#5-jornada-e-cadastros) | 8. [Checklist antes de publicar](#8-checklist-antes-de-publicar) |
+| 2. [O que entra e o que fica de fora](#2-o-que-entra-e-o-que-fica-de-fora) | 5. [Jornada e cadastros](#5-jornada-e-cadastros) | 8. [Critérios de qualidade](#8-critérios-de-qualidade) |
 | 3. [Decisões e o porquê](#3-decisões-e-o-porquê) | 6. [Identidade visual](#6-identidade-visual) | 9. [Histórico](#9-histórico) |
 
 ---
@@ -79,7 +79,7 @@ Fechadas numa sabatina de quatro rodadas e revistas durante o desenho (D9 e D16)
 | D11 | Suporte no fim | É para quem já comprou, que sabe procurar | Suporte logo abaixo do card principal |
 | D12 | Poppins nos títulos, Inter nos textos | Poppins é a fonte da marca; Inter lê bem em tamanho pequeno | Poppins em tudo |
 | D13 | Rodapé aponta para o Instagram do fundador | Quem chega já está no perfil da escola; o fundador reforça a autoridade | Linkar o próprio perfil de novo |
-| D14 | Tela de campanha desenhada desde já | O bloco já existe no código; desenhar agora evita improviso | Desenhar só quando precisar |
+| D14 | Tela de campanha desenhada desde já | O bloco já existe no código; desenhar junto evita improviso | Desenhar só quando precisar |
 | D15 | Evoluir o projeto que já existe | Rastreio, segurança e nota 99 já estão prontos | Uma página nova do zero |
 | D16 | Aula e grupo VIP com miniatura; suporte com o símbolo do WhatsApp | Imagem diz o que é antes do texto: vídeo com play, grupo do Dr. William no WhatsApp | Ícones genéricos (play e estrela) |
 
@@ -157,7 +157,7 @@ A v2 adota a identidade das páginas de venda da A Nova Saúde. Os valores viram
 
 Quatro fases. A próxima só começa com a aprovação da anterior.
 
-<p align="center"><img src="img/etapas.webp" alt="Quatro fases: documentar (feito), desenhar (agora), codar e publicar e medir, com aprovações entre elas; e o caminho de uma decisão: sabatina, plano, desenho, código, decisões no README" width="100%"></p>
+<p align="center"><img src="img/etapas.webp" alt="Quatro fases: documentar, desenhar, codar e publicar e medir, com aprovações entre elas; e o caminho de uma decisão: sabatina, plano, desenho, código, decisões no README" width="100%"></p>
 
 1. **Documentar.** Este documento. A v1 fica marcada como `v1.0` no Git antes de qualquer mudança, para a comparação ficar no histórico.
 2. **Desenhar.** Uma tela por bloco, com as telas da v1 ao lado para comparar.
@@ -168,18 +168,20 @@ Quatro fases. A próxima só começa com a aprovação da anterior.
 
 ---
 
-## 8. Checklist antes de publicar
+## 8. Critérios de qualidade
 
-- [ ] Desenho aprovado (página, fotos e capas)
-- [ ] Todos os links preenchidos no `js/links.js` (aula, VIP, os dois protocolos, parceiros e suporte), nenhum botão com a etiqueta "link provisório"
-- [ ] UTM conferida em cada botão, inclusive nas duas páginas de cadastro
-- [ ] Botão principal visível sem rolar num iPhone e num Android, dentro do navegador do Instagram
-- [ ] Verde só no botão principal; vermelho só na campanha
-- [ ] Lighthouse no celular com Performance 90 ou mais (v1: 99)
-- [ ] Nota A ou A+ no securityheaders.com e Console sem erros de CSP
-- [ ] Cartão de compartilhamento conferido no WhatsApp
-- [ ] CRM e aviso educativo visíveis
-- [ ] [README principal](../../README.md) e "Decisões de projeto" atualizados
+O padrão que a v2 cumpre em cada publicação, o mesmo da v1:
+
+| Área | Critério |
+|---|---|
+| Links | Todos no `js/links.js`, cada um com UTM própria, inclusive as duas páginas de cadastro |
+| Primeira tela | Botão principal visível sem rolar no iPhone e no Android, dentro do navegador do Instagram |
+| Cores | Verde só no botão principal; vermelho só na campanha |
+| Desempenho | Lighthouse no celular com Performance 90 ou mais (v1: 99) |
+| Segurança | Nota A ou A+ no securityheaders.com e nenhum erro de CSP no Console |
+| Compartilhamento | Cartão do link conferido no WhatsApp |
+| Publicidade médica | CRM e aviso educativo sempre visíveis |
+| Documentação | [README principal](../../README.md) e decisões de projeto em dia |
 
 ---
 
