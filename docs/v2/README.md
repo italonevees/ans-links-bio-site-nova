@@ -42,7 +42,7 @@ A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do d
 | O card principal é longo | Vitrine de trilhas + 3 benefícios + botão | Muito texto antes do clique, e o texto do botão quebra em duas linhas |
 | Os parceiros ocupam quase uma tela | Dois cards de cerca de 290 px | As marcas indicadas disputam atenção com a própria escola |
 
-**Objetivo da v2:** quem é a A Nova Saúde e o botão principal **na primeira tela**. Logo abaixo, para quem ainda não está pronto: a aula gratuita e os dois protocolos de entrada, depois o grupo VIP.
+**Objetivo da v2:** quem é a A Nova Saúde e o botão principal **na primeira tela**. Logo abaixo, os dois protocolos de entrada, que a pessoa pode comprar primeiro; depois, para quem ainda não está pronto, a aula gratuita e o grupo VIP.
 
 ---
 
@@ -62,7 +62,7 @@ A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do d
 
 ## 3. Decisões e o porquê
 
-Fechadas numa sabatina de quatro rodadas e revistas durante o desenho. Cada uma diz o que foi decidido, por quê e o que ficou de fora.
+Fechadas numa sabatina de quatro rodadas e revistas durante o desenho (D9 e D16). Cada uma diz o que foi decidido, por quê e o que ficou de fora.
 
 | # | Decisão | Por quê | Descartado |
 |---|---|---|---|
@@ -74,39 +74,44 @@ Fechadas numa sabatina de quatro rodadas e revistas durante o desenho. Cada uma 
 | D6 | Card principal enxuto | Na bio a decisão leva segundos; os detalhes estão na página de venda | Manter a vitrine de trilhas |
 | D7 | Aula gratuita com cadastro em página externa | Gera contatos sem guardar dados na bio | Aula sem cadastro ou formulário na bio |
 | D8 | Grupo VIP com cadastro próprio | Quem quer a aula nem sempre quer o grupo: dois pontos de captura | Uma página única para os dois |
-| D9 | Botão direto para dois protocolos: Zero Toxina e Desincha e Desinflama | Dois produtos de entrada logo após a aula concentram o clique; uma vitrine de 17 dilui a escolha | Carrossel com os 17 produtos |
+| D9 | Botão direto para dois protocolos: Zero Toxina e Desincha e Desinflama | Dois produtos de entrada logo após o card principal concentram o clique; uma vitrine de 17 dilui a escolha | Carrossel com os 17 produtos |
 | D10 | Parceiros em cards compactos, sem cupom | Página mais curta, foco na escola, exclusividade de quem já é aluno | Cards grandes com foto e cupom |
 | D11 | Suporte no fim | É para quem já comprou, que sabe procurar | Suporte logo abaixo do card principal |
 | D12 | Poppins nos títulos, Inter nos textos | Poppins é a fonte da marca; Inter lê bem em tamanho pequeno | Poppins em tudo |
 | D13 | Rodapé aponta para o Instagram do fundador | Quem chega já está no perfil da escola; o fundador reforça a autoridade | Linkar o próprio perfil de novo |
 | D14 | Tela de campanha desenhada desde já | O bloco já existe no código; desenhar agora evita improviso | Desenhar só quando precisar |
 | D15 | Evoluir o projeto que já existe | Rastreio, segurança e nota 99 já estão prontos | Uma página nova do zero |
+| D16 | Aula e grupo VIP com miniatura; suporte com o símbolo do WhatsApp | Imagem diz o que é antes do texto: vídeo com play, grupo do Dr. William no WhatsApp | Ícones genéricos (play e estrela) |
 
 > **Decisão revista:** a D2 substitui a escolha da v1 ("identidade das artes do Instagram"). Na v1, a página conversava com o lugar de onde vem o clique; na v2, ela conversa com o lugar para onde o clique vai. O registro fica no [histórico](#9-histórico).
 
-> **Decisão revista:** a D9 trocava a lista de links por um carrossel com os 17 produtos. No desenho, a escolha mudou: a bio passa a divulgar só os dois protocolos de entrada, cada um com botão próprio, logo depois da aula gratuita.
+> **Decisão revista:** a D9 trocava a lista de links por um carrossel com os 17 produtos. No desenho, a escolha mudou: a bio passa a divulgar só os dois protocolos de entrada, cada um com botão próprio, logo depois do card principal e antes da aula gratuita.
 
 ---
 
 ## 4. Da v1 para a v2, bloco por bloco
 
-Uma ordem mais clara: primeiro a escola, depois a aula e os dois protocolos de entrada, por fim o que é para quem já é aluno.
+Uma ordem mais clara: primeiro a escola, depois os dois protocolos de entrada, em seguida a aula e o grupo VIP, por fim o que é para quem já é aluno.
 
-<p align="center"><img src="img/estrutura.webp" alt="Comparativo de estrutura: blocos da v1 ligados por setas aos blocos da v2. O carrossel de produtos dá lugar a dois protocolos logo após a aula, o grupo VIP vem depois deles e o suporte desce para o fim; topo, card principal e parceiros encolhem; aula e VIP ganham cadastro" width="100%"></p>
+<p align="center"><img src="img/estrutura.webp" alt="Comparativo de estrutura: blocos da v1 ligados por setas aos blocos da v2. O carrossel de produtos dá lugar a dois protocolos logo após o card principal, aula e grupo VIP vêm depois deles e o suporte desce para o fim; topo, card principal e parceiros encolhem; aula e VIP ganham cadastro" width="100%"></p>
 
 | Ordem | Bloco | Destino do clique | `utm_content` | O que muda em relação à v1 |
 |---|---|---|---|---|
 | 1 | Topo | — | — | De 560 px para cerca de 360 px |
 | 2 | Entrar na Nova Saúde | página de venda da plataforma | `plataforma` | Título, uma linha e o botão |
 | — | Campanha *(liga e desliga)* | oferta da ação | nome da ação | Ganha desenho na identidade nova |
-| 3 | Aula gratuita | página de cadastro da aula | `aula-gratuita` | O texto avisa que há cadastro |
-| 4 | Protocolos do Dr. William | página do Zero Toxina · quiz do Desincha e Desinflama | `zero-toxina` · `desincha-e-desinflama` | Entram no lugar do carrossel de 17 produtos |
-| 5 | Grupo VIP | página de cadastro do VIP | `grupo-vip` | O texto avisa que há cadastro |
+| 3 | Protocolos do Dr. William | página do Zero Toxina · quiz do Desincha e Desinflama | `zero-toxina` · `desincha-e-desinflama` | Entram no lugar do carrossel de 17 produtos |
+| 4 | Aula gratuita | página de cadastro da aula | `aula-gratuita` | Miniatura de vídeo; o texto avisa que há cadastro |
+| 5 | Grupo VIP | página de cadastro do VIP | `grupo-vip` | Miniatura com o Dr. William e o WhatsApp; o texto avisa que há cadastro |
 | 6 | Marcas parceiras | loja de cada marca | nome da marca | Cards de ~290 px para 84 px |
-| 7 | Fale com nosso time | WhatsApp com mensagem pronta | — | Desce para o fim |
+| 7 | Fale com nosso time | WhatsApp com mensagem pronta | — | Desce para o fim, com o símbolo do WhatsApp |
 | 8 | Rodapé | Instagram do fundador | — | Só a identidade nova |
 
 Cada bloco é uma tela no desenho e uma seção marcada no `index.html` com `<!-- ===== NOME ===== -->`.
+
+<p align="center"><img src="img/pagina.webp" alt="Prévia da página inteira da v2 no celular: topo com a foto do Dr. William, card com o botão verde Quero entrar na Nova Saúde, que termina antes da linha amarela do fim da primeira tela; depois os protocolos Zero Toxina e Desincha e Desinflama, a aula gratuita com miniatura de vídeo, o grupo VIP com o Dr. William e o símbolo do WhatsApp, as marcas VermeFree e Botanika, o suporte pelo WhatsApp e o rodapé com CRM" width="340"></p>
+
+<p align="center"><sub>Prévia da página inteira. A linha amarela marca o fim da primeira tela no navegador do Instagram: o botão principal fica acima dela.</sub></p>
 
 ---
 
@@ -119,7 +124,7 @@ A grande novidade da v2: a aula gratuita e o grupo VIP passam por uma página de
 - **A bio não guarda dados.** O cadastro acontece numa página externa; a bio continua estática, rápida e sem formulário.
 - **Cada cadastro tem link e UTM próprios.** Assim dá para comparar qual dos dois caminhos traz mais contatos.
 - **Aula e grupo VIP ficam separados.** São públicos diferentes: quem quer assistir à aula nem sempre quer entrar no grupo.
-- **Os protocolos vêm logo depois da aula.** Quem se interessou pela aula encontra em seguida os dois produtos de entrada: o Zero Toxina vai à página de venda, o Desincha e Desinflama ao quiz que monta o protocolo.
+- **Os protocolos vêm antes da aula.** A página sugere a compra primeiro: o Zero Toxina vai à página de venda, o Desincha e Desinflama ao quiz que monta o protocolo. Aula e grupo VIP ficam para quem ainda não está pronto.
 - **Todo link novo entra pelo [`js/links.js`](../../js/links.js)**, então já nasce com UTM.
 
 ---
@@ -142,7 +147,7 @@ A v2 adota a identidade das páginas de venda da A Nova Saúde. Os valores viram
 | Textos | Inter 400–600 | Subtítulos, descrições, rodapé |
 
 **Regras:**
-- O verde aparece **uma vez** por tela. Se dois elementos pedirem verde, um deles está errado.
+- O verde aparece **uma vez** por tela. Se dois elementos pedirem verde, um deles está errado. Exceção: o símbolo do WhatsApp mantém o verde da própria marca (`#25D366`), só em tamanho de ícone.
 - Nada abaixo de 13 px, sempre com contraste alto sobre o preto.
 - Publicidade médica (regras do CFM): sem promessa de cura ou resultado, sem antes e depois, CRM e aviso "Conteúdo educativo. Não substitui a consulta médica." sempre visíveis.
 
@@ -188,6 +193,7 @@ Quatro fases. A próxima só começa com a aprovação da anterior.
 | 28/12/2026 | Documentação da v2 publicada; início do desenho |
 | 28/12/2026 | Oito telas desenhadas e a página inteira montada: o botão principal fica acima da dobra |
 | 28/12/2026 | D9 revista: sai o carrossel de produtos, entram os botões do Zero Toxina e do Desincha e Desinflama |
+| 28/12/2026 | Protocolos sobem para antes da aula; aula e grupo VIP ganham miniatura e o suporte, o símbolo do WhatsApp (D16) |
 
 ---
 
