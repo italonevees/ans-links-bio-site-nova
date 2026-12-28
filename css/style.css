@@ -26,8 +26,8 @@
   --fundo:        #050611;
   --texto:        #FFFFFF;
   --texto-apoio:  #B7BCCB;
-  --card:         rgba(255, 255, 255, .05);
-  --borda:        rgba(255, 255, 255, .12);
+  --card:         rgba(255, 255, 255, .06);
+  --borda:        rgba(255, 255, 255, .14);
   --azul-marca:   #005EFF;   /* marca-texto da frase do topo */
   --ciano:        #04B4FC;   /* rótulos, ícones e setas */
   --acao:         #22FF66;   /* só o botão principal */
@@ -51,8 +51,16 @@ body {
 }
 h1, h2, p { margin: 0; }
 
-/* 3. COLUNA CENTRAL com largura de celular */
-.pagina { max-width: 480px; margin: 0 auto; min-height: 100vh; overflow: hidden; }
+/* 3. COLUNA CENTRAL com largura de celular.
+   O fundo começa escuro atrás da foto e vai clareando num degradê azul até o rodapé,
+   com um brilho azul na lateral, para a parte de baixo não ficar só preta. */
+.pagina {
+  max-width: 480px; margin: 0 auto; min-height: 100vh; overflow: hidden;
+  background:
+    radial-gradient(90% 40% at 110% 55%, rgba(0, 94, 255, .28), rgba(0, 94, 255, 0) 70%),
+    radial-gradient(80% 30% at -10% 85%, rgba(4, 180, 252, .16), rgba(4, 180, 252, 0) 70%),
+    linear-gradient(180deg, var(--fundo) 0, var(--fundo) 330px, #071A42 760px, #0A2D68 1250px, #0D4A8A 100%);
+}
 
 /* Link "pular para os links": invisível até receber o foco do teclado */
 .pular {
@@ -140,8 +148,7 @@ h1, h2, p { margin: 0; }
 .card:active { transform: scale(.98); }
 .miniatura { flex: none; width: 64px; height: 76px; object-fit: cover; border-radius: 10px; }
 .miniatura.quadrada { width: 58px; height: 58px; }
-.capa-zero { object-position: center 80%; }   /* mostra o nome do protocolo na capa */
-.capa-desincha { object-position: left center; }   /* o nome do protocolo fica à esquerda da capa */
+.capa { object-position: center 80%; }   /* capas dos protocolos: mostra o rosto e o nome do protocolo */
 .card .texto { flex: 1; display: flex; flex-direction: column; gap: 4px; }
 .card strong { font: 600 16px/22px var(--fonte-titulo); }
 .card .texto span { font-size: 14px; line-height: 20px; color: var(--texto-apoio); }
