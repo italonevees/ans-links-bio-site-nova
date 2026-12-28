@@ -12,7 +12,7 @@
 > **Resumo**
 > 1. **O quê:** a versão 2 da [página de links da A Nova Saúde](../../README.md), redesenhada sobre o mesmo código.
 > 2. **Por quê:** na v1, o botão principal fica abaixo da primeira tela e a página ficou longa para quem decide em segundos.
-> 3. **Como:** topo mais curto, um card principal enxuto, uma cor forte para um clique só e um cadastro próprio para a aula gratuita e para o grupo VIP.
+> 3. **Como:** topo mais curto, um card principal enxuto, uma cor forte para um clique só, um cadastro próprio para a aula gratuita e para o grupo VIP, e botão direto para os dois protocolos de entrada.
 > 4. **O que não muda:** UTM automática, cabeçalhos de segurança, nota 99 de desempenho e a regra de um papel por bloco.
 > 5. **Processo:** cada decisão nasce numa sabatina, é escrita aqui com o porquê, desenhada tela por tela e só então vira código.
 
@@ -42,7 +42,7 @@ A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do d
 | O card principal é longo | Vitrine de trilhas + 3 benefícios + botão | Muito texto antes do clique, e o texto do botão quebra em duas linhas |
 | Os parceiros ocupam quase uma tela | Dois cards de cerca de 290 px | As marcas indicadas disputam atenção com a própria escola |
 
-**Objetivo da v2:** quem é a A Nova Saúde e o botão principal **na primeira tela**. Aula gratuita e grupo VIP logo abaixo, para quem ainda não está pronto.
+**Objetivo da v2:** quem é a A Nova Saúde e o botão principal **na primeira tela**. Logo abaixo, para quem ainda não está pronto: a aula gratuita e os dois protocolos de entrada, depois o grupo VIP.
 
 ---
 
@@ -55,13 +55,14 @@ A v1 está no ar e funciona. Medindo como as pessoas chegam, três detalhes do d
 **Fica de fora, de propósito:**
 - **Cupom das marcas parceiras:** o desconto tiraria a exclusividade de quem já é aluno.
 - **Formulário dentro da bio:** exigiria um serviço para guardar dados. O cadastro acontece numa página externa.
+- **Vitrine com todos os produtos:** a bio divulga só os dois protocolos de entrada; os demais conteúdos ficam para a plataforma e para as campanhas.
 - **Começar do zero:** o código da v1 já tem rastreio, segurança e desempenho prontos.
 
 ---
 
 ## 3. Decisões e o porquê
 
-Fechadas numa sabatina de quatro rodadas. Cada uma diz o que foi decidido, por quê e o que ficou de fora.
+Fechadas numa sabatina de quatro rodadas e revistas durante o desenho. Cada uma diz o que foi decidido, por quê e o que ficou de fora.
 
 | # | Decisão | Por quê | Descartado |
 |---|---|---|---|
@@ -73,7 +74,7 @@ Fechadas numa sabatina de quatro rodadas. Cada uma diz o que foi decidido, por q
 | D6 | Card principal enxuto | Na bio a decisão leva segundos; os detalhes estão na página de venda | Manter a vitrine de trilhas |
 | D7 | Aula gratuita com cadastro em página externa | Gera contatos sem guardar dados na bio | Aula sem cadastro ou formulário na bio |
 | D8 | Grupo VIP com cadastro próprio | Quem quer a aula nem sempre quer o grupo: dois pontos de captura | Uma página única para os dois |
-| D9 | Carrossel com os 17 produtos, só a capa | Mostra que há mais que a plataforma, sem alongar; sem preço, nada fica desatualizado | Cards com nome e preço |
+| D9 | Botão direto para dois protocolos: Zero Toxina e Desincha e Desinflama | Dois produtos de entrada logo após a aula concentram o clique; uma vitrine de 17 dilui a escolha | Carrossel com os 17 produtos |
 | D10 | Parceiros em cards compactos, sem cupom | Página mais curta, foco na escola, exclusividade de quem já é aluno | Cards grandes com foto e cupom |
 | D11 | Suporte no fim | É para quem já comprou, que sabe procurar | Suporte logo abaixo do card principal |
 | D12 | Poppins nos títulos, Inter nos textos | Poppins é a fonte da marca; Inter lê bem em tamanho pequeno | Poppins em tudo |
@@ -83,13 +84,15 @@ Fechadas numa sabatina de quatro rodadas. Cada uma diz o que foi decidido, por q
 
 > **Decisão revista:** a D2 substitui a escolha da v1 ("identidade das artes do Instagram"). Na v1, a página conversava com o lugar de onde vem o clique; na v2, ela conversa com o lugar para onde o clique vai. O registro fica no [histórico](#9-histórico).
 
+> **Decisão revista:** a D9 trocava a lista de links por um carrossel com os 17 produtos. No desenho, a escolha mudou: a bio passa a divulgar só os dois protocolos de entrada, cada um com botão próprio, logo depois da aula gratuita.
+
 ---
 
 ## 4. Da v1 para a v2, bloco por bloco
 
-Os mesmos caminhos, numa ordem mais clara: o que vende vem primeiro, o que é para quem já é aluno vai para o fim.
+Uma ordem mais clara: primeiro a escola, depois a aula e os dois protocolos de entrada, por fim o que é para quem já é aluno.
 
-<p align="center"><img src="img/estrutura.webp" alt="Comparativo de estrutura: nove blocos da v1 ligados por setas aos nove blocos da v2. Produtos sobem para antes dos parceiros e o suporte desce para o fim; topo, card principal e parceiros encolhem; aula e VIP ganham cadastro" width="100%"></p>
+<p align="center"><img src="img/estrutura.webp" alt="Comparativo de estrutura: blocos da v1 ligados por setas aos blocos da v2. O carrossel de produtos dá lugar a dois protocolos logo após a aula, o grupo VIP vem depois deles e o suporte desce para o fim; topo, card principal e parceiros encolhem; aula e VIP ganham cadastro" width="100%"></p>
 
 | Ordem | Bloco | Destino do clique | `utm_content` | O que muda em relação à v1 |
 |---|---|---|---|---|
@@ -97,9 +100,9 @@ Os mesmos caminhos, numa ordem mais clara: o que vende vem primeiro, o que é pa
 | 2 | Entrar na Nova Saúde | página de venda da plataforma | `plataforma` | Título, uma linha e o botão |
 | — | Campanha *(liga e desliga)* | oferta da ação | nome da ação | Ganha desenho na identidade nova |
 | 3 | Aula gratuita | página de cadastro da aula | `aula-gratuita` | O texto avisa que há cadastro |
-| 4 | Grupo VIP | página de cadastro do VIP | `grupo-vip` | O texto avisa que há cadastro |
-| 5 | Produtos do Dr. William | página de cada produto | nome do produto | Sobe para antes dos parceiros |
-| 6 | Marcas parceiras | loja de cada marca | nome da marca | Cards de ~290 px para ~88 px |
+| 4 | Protocolos do Dr. William | página do Zero Toxina · quiz do Desincha e Desinflama | `zero-toxina` · `desincha-e-desinflama` | Entram no lugar do carrossel de 17 produtos |
+| 5 | Grupo VIP | página de cadastro do VIP | `grupo-vip` | O texto avisa que há cadastro |
+| 6 | Marcas parceiras | loja de cada marca | nome da marca | Cards de ~290 px para 84 px |
 | 7 | Fale com nosso time | WhatsApp com mensagem pronta | — | Desce para o fim |
 | 8 | Rodapé | Instagram do fundador | — | Só a identidade nova |
 
@@ -109,13 +112,14 @@ Cada bloco é uma tela no desenho e uma seção marcada no `index.html` com `<!-
 
 ## 5. Jornada e cadastros
 
-A grande novidade da v2: a aula gratuita e o grupo VIP passam por uma página de cadastro antes do destino. Os outros caminhos continuam indo direto.
+A grande novidade da v2: a aula gratuita e o grupo VIP passam por uma página de cadastro antes do destino. Os outros caminhos continuam indo direto, inclusive os dois protocolos.
 
-<p align="center"><img src="img/jornada.webp" alt="Jornada da v2: da bio da A Nova Saúde saem sete botões. Aula gratuita passa pelo cadastro da aula até a aula gravada; grupo VIP passa pelo cadastro do VIP até o convite no WhatsApp; os demais vão direto ao destino" width="100%"></p>
+<p align="center"><img src="img/jornada.webp" alt="Jornada da v2: da bio da A Nova Saúde saem oito botões. Aula gratuita passa pelo cadastro da aula até a aula gravada; grupo VIP passa pelo cadastro do VIP até o convite no WhatsApp; os dois protocolos, o Zero Toxina e o Desincha e Desinflama, e os demais vão direto ao destino" width="100%"></p>
 
 - **A bio não guarda dados.** O cadastro acontece numa página externa; a bio continua estática, rápida e sem formulário.
 - **Cada cadastro tem link e UTM próprios.** Assim dá para comparar qual dos dois caminhos traz mais contatos.
 - **Aula e grupo VIP ficam separados.** São públicos diferentes: quem quer assistir à aula nem sempre quer entrar no grupo.
+- **Os protocolos vêm logo depois da aula.** Quem se interessou pela aula encontra em seguida os dois produtos de entrada: o Zero Toxina vai à página de venda, o Desincha e Desinflama ao quiz que monta o protocolo.
 - **Todo link novo entra pelo [`js/links.js`](../../js/links.js)**, então já nasce com UTM.
 
 ---
@@ -129,7 +133,7 @@ A v2 adota a identidade das páginas de venda da A Nova Saúde. Os valores viram
 | Papel | Valor | Onde aparece |
 |---|---|---|
 | Fundo | `#050611`, com brilho azul atrás da foto | Página inteira |
-| Superfície dos cards | branco a 5% + borda branca a 12% | Aula, VIP, suporte, parceiros |
+| Superfície dos cards | branco a 5% + borda branca a 12% | Aula, protocolos, VIP, suporte, parceiros |
 | Azul da marca | `#005EFF` | Marca-texto da frase do topo |
 | Ciano | `#04B4FC` | Ícones, rótulos, átomo do logo |
 | Ação | `#22FF66`, texto preto em caixa alta | Só o botão "Quero entrar na Nova Saúde" |
@@ -162,7 +166,7 @@ Quatro fases. A próxima só começa com a aprovação da anterior.
 ## 8. Checklist antes de publicar
 
 - [ ] Desenho aprovado (página, fotos e capas)
-- [ ] Todos os links preenchidos no `js/links.js`, nenhum botão com a etiqueta "link provisório"
+- [ ] Todos os links preenchidos no `js/links.js` (aula, VIP, os dois protocolos, parceiros e suporte), nenhum botão com a etiqueta "link provisório"
 - [ ] UTM conferida em cada botão, inclusive nas duas páginas de cadastro
 - [ ] Botão principal visível sem rolar num iPhone e num Android, dentro do navegador do Instagram
 - [ ] Verde só no botão principal; vermelho só na campanha
@@ -182,6 +186,8 @@ Quatro fases. A próxima só começa com a aprovação da anterior.
 | 27/12/2026 | Sabatina de quatro rodadas fecha as decisões D1 a D15 |
 | 27/12/2026 | Telas da v1 separadas lado a lado no desenho, para comparar |
 | 28/12/2026 | Documentação da v2 publicada; início do desenho |
+| 28/12/2026 | Oito telas desenhadas e a página inteira montada: o botão principal fica acima da dobra |
+| 28/12/2026 | D9 revista: sai o carrossel de produtos, entram os botões do Zero Toxina e do Desincha e Desinflama |
 
 ---
 
