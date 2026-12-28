@@ -16,8 +16,10 @@ const UTM_PADRAO = {
 //    url vazia ('') = link ainda não definido: o botão fica marcado como provisório.
 const LINKS = {
   plataforma:   { url: 'https://anovasaude.com.br/a-nova-saude-ans-bio-pv', content: 'plataforma' },
-  aulaGratuita: { url: '', content: 'aula-gratuita' },                       // ⏳ link do webinário
-  grupoVip:     { url: '', content: 'grupo-vip' },                           // ⏳ link do grupo VIP
+  zeroToxina:   { url: 'https://anovasaude.com.br/lp/pv16-07-protocolo-zero-toxinas-vendas/', content: 'zero-toxina' },
+  desincha:     { url: '', content: 'desincha-e-desinflama' },               // ⏳ link do quiz do Desincha e Desinflama
+  aulaGratuita: { url: '', content: 'aula-gratuita' },                       // ⏳ página de cadastro da aula
+  grupoVip:     { url: '', content: 'grupo-vip' },                           // ⏳ página de cadastro do grupo VIP
   vermefree:    { url: 'https://l.vermefree.com.br/vermefree-vf-stories', content: 'vermefree' },
   botanika:     { url: 'https://botanikabrasil.com.br/collections/todos-de-a-z?cmpid=6af329351b72ea4a0fa524d0', content: 'botanika' },
   instagram:    { url: 'https://www.instagram.com/drwilliamaraujo/', semUtm: true },
@@ -30,15 +32,15 @@ const SUPORTE = {
 };
 
 // 4) Campanha ativa: troque os dados e mude "ativa" para true. Para tirar do ar: false.
+//    O bloco aparece logo abaixo do botão principal, em vermelho (a única cor de alerta da página).
 const CAMPANHA = {
   ativa: false,
-  rotulo: 'Campanha do mês',
-  titulo: 'Protocolo Zero Toxinas',
-  texto: '+2.300 alunos · bônus Manual da Desparasitação',
-  imagem: 'img/capas/protocolo-zero-toxina.webp',
-  botao: 'Quero o Zero Toxinas',
-  url: 'https://anovasaude.com.br/lp/pv16-07-protocolo-zero-toxinas-vendas/',
-  campanha: 'zero-toxinas-dez26',   // vira o utm_campaign desta ação
+  etiqueta: 'Só até domingo',                         // aviso curto, com prazo
+  titulo: 'Nome da ação',
+  texto: 'Uma linha sobre a condição, com prazo.',
+  imagem: 'img/capas/a-triade-da-saude.webp',         // capa da ação (240×353, .webp)
+  url: 'https://anovasaude.com.br/',                  // página da oferta (link limpo, sem UTM)
+  campanha: 'nome-da-acao-mes',                       // vira o utm_campaign desta ação
 };
 
 // ---------------------------------------------------------
