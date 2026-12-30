@@ -253,6 +253,6 @@ O que mudou em cada versão, item por item, está no [CHANGELOG](CHANGELOG.md).
 
 **Como foi feito:** projeto dirigido por Ítalo Neves para a A Nova Saúde e construído em conjunto com o Claude Code, no desenho, no código e na documentação.
 
-**Autoria:** Ítalo Neves (Patrono), para a A Nova Saúde.
+**Autoria:** Ítalo Neves, para a A Nova Saúde.
 
 **Direitos de imagem e marcas:** fotos, logos, capas de produtos e marcas parceiras pertencem aos seus donos e estão aqui só para mostrar o projeto. O código pode ser estudado; as imagens não podem ser reutilizadas.

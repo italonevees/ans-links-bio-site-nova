@@ -275,6 +275,6 @@ Cada mudança nasce numa sessão de perguntas que testa a ideia antes do desenho
 | Versões | Git e GitHub |
 | Hospedagem | Vercel |
 
-**Autoria:** Ítalo Neves (Patrono), para a A Nova Saúde.
+**Autoria:** Ítalo Neves, para a A Nova Saúde.
 
 **Direitos de imagem e marcas:** fotos, logos, capas de produtos e marcas parceiras pertencem aos seus donos e estão aqui só para mostrar o projeto. O código pode ser estudado; as imagens não podem ser reutilizadas.
