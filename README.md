@@ -246,11 +246,13 @@ O que mudou em cada versão, item por item, está no [CHANGELOG](CHANGELOG.md).
 | Etapa | Ferramenta |
 |---|---|
 | Sabatina, desenho e documentação | Claude e Paper |
-| Código | VS Code com Live Server |
+| Código | Claude Code e VS Code com Live Server |
 | Imagens | WebP gerado a partir das fotos originais |
 | Versões | Git e GitHub |
 | Hospedagem | Vercel |
 
-**Autoria:** projeto feito por Patrono e Ítalo para a A Nova Saúde.
+**Como foi feito:** projeto dirigido por Ítalo Neves para a A Nova Saúde e construído em conjunto com o Claude Code, no desenho, no código e na documentação.
+
+**Autoria:** Ítalo Neves (Patrono), para a A Nova Saúde.
 
 **Direitos de imagem e marcas:** fotos, logos, capas de produtos e marcas parceiras pertencem aos seus donos e estão aqui só para mostrar o projeto. O código pode ser estudado; as imagens não podem ser reutilizadas.
